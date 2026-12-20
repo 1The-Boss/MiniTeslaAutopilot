@@ -1,0 +1,9 @@
+albumentations
+huggingface_hub
+import-ipynb
+matplotlib
+numpy
+opencv-python-headless
+segmentation-models-pytorch
+timm
+torch
